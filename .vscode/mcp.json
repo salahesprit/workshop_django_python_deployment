@@ -1,0 +1,40 @@
+{
+    "servers": {
+        "sayHello": {
+            "type":"stdio",
+            "command": "C:\\Users\\SALAH2004\\.local\\bin\\uv.exe",
+            "args": [
+                "run",
+                "main.py",
+            ],
+            "env": {}
+        }
+        ,"calculator": {
+            "type":"stdio",
+            "command": "C:\\Users\\SALAH2004\\.local\\bin\\uv.exe",
+            "args": [
+                "run",
+                "calculator.py",
+            ],
+            "env": {}
+        }
+        ,"flightinfo":{
+            "type":"stdio",
+            "command":"C:\\Users\\SALAH2004\\.local\\bin\\uv.exe",
+            "args": [
+                "run",
+                "flight_server.py",
+            ],
+            "env": {}
+        }
+        ,"OpenLibrary Assistant":{
+            "type":"stdio",
+            "command":"C:\\Users\\SALAH2004\\.local\\bin\\uv.exe",
+            "args": [
+                "run",
+                "openLibrary_mcp.py",
+            ],
+            "env": {}
+        }
+    }
+}
